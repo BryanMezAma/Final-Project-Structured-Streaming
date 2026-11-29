@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 from kafka import KafkaProducer
 
 HOURLY_RATE = 20.0
-ACELERATION = 10   # 1 real second = 10 minutes in simulation
+ACELERATION = 10  
 
 parser = argparse.ArgumentParser()
 parser.add_argument("--broker", default="localhost:9092")
